@@ -222,14 +222,14 @@ export default function Contact() {
               </a>
 
               <a
-                href="https://github.com"
+                href="https://github.com/Kaushik-123-design"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="p-5 rounded-xl glassmorphism border border-white/5 hover:border-accent/30 flex flex-col gap-2 group transition-all duration-300"
               >
                 <FiGithub size={18} className="text-accent group-hover:scale-110 transition-transform duration-300" />
                 <span className="text-[10px] font-mono tracking-wider text-text-muted uppercase">GITHUB</span>
-                <span className="text-xs font-semibold text-white truncate">github.com/kaushik</span>
+                <span className="text-xs font-semibold text-white truncate">github.com/Kaushik-123-design</span>
               </a>
             </div>
 
